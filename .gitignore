@@ -1,0 +1,76 @@
+# Default-ignore workspace root (keep only source code, tools, assets, and docs)
+/*
+!.gitignore
+!agent.md
+!管理后台-分发.cmd
+!管理后台-埋点.cmd
+!埋点报告.cmd
+!埋点自检.cmd
+!docs/
+!work/
+!客户端协议分析-2026-11-15/
+
+# Docs: exclude exported binaries
+docs/*.pdf
+docs/*.docx
+
+# Protocol analysis & tools: keep docs and source tools only
+客户端协议分析-2026-11-15/*
+!客户端协议分析-2026-11-15/*.md
+!客户端协议分析-2026-11-15/tools/
+客户端协议分析-2026-11-15/tools/collect/abc_dump/
+
+# Work directory: keep source code, admin_ui, core build assets, and docs
+work/*
+!work/*.py
+!work/*.pyw
+!work/*.md
+!work/admin_ui/
+!work/tel_client/
+!work/打开自研客户端.cmd
+!work/replay_template.json
+!work/peak_preheat.json
+!work/battle_3v3_frames.json
+!work/world_load_template.json
+!work/logo.png
+!work/app.ico
+
+# Exclude one-off scratch / patch scripts and auto-generated monitor reports in work/
+work/_*.py
+work/v168_monitor_report.md
+
+# Admin UI build / dependency outputs
+work/admin_ui/node_modules/
+work/admin_ui/.next/
+work/admin_ui/out/
+work/admin_ui/.vercel/
+work/admin_ui/.env*
+
+# Telemetry client: keep Python modules only, exclude QA/selftest outputs
+work/tel_client/*
+!work/tel_client/*.py
+
+# Global safety rules (never commit secrets, credentials, caches, or build outputs)
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.dll
+*.exe
+*.zip
+*.7z
+*.rar
+*.key
+*.pem
+*.p12
+*.pfx
+*.bak
+*.log
+*.lock
+*.bin
+*.pcap
+*.pcapng
+.env
+.env.*
+admin_cfg.json
+cred_*.json
